@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tutorial 8</title>
+</head>
+<body>
+    <p>This is tutorial 8.
+        This video provides a detailed tutorial on the git restore command, explaining its importance and how to use it to undo changes in your working directory and unstage files (0:06). The instructor demonstrates the process from scratch, including setting up a new working directory, initializing a Git repository, creating files, and pushing code to GitHub (0:24-6:20). The core of the video focuses on practical examples of using git restore for both modified but unstaged files and files that have been added to the staging area (7:15-11:00).
+
+Here are the Git commands discussed in the video:
+
+git init (3:02): This command initializes a new Git repository in your working directory, setting up the necessary Git files.
+git add or git add . (3:18): This command adds changes from your working directory to the staging area. You can specify a file name or use . to stage all changes.
+git commit -m "commit message" (4:11): This command records the staged changes to your local repository with a descriptive message.
+git branch (4:53): Used to list, create, or delete branches. In the video, it's used to check the current branch name.
+git branch -M (5:06): This command renames your current branch. In the video, it's used to rename "master" to "main."
+git remote add origin (5:32): This command connects your local repository to a remote repository (e.g., on GitHub) by adding a remote named "origin" with the specified URL.
+git push -u origin main (5:51): This command pushes your committed changes from your local repository to the specified remote repository and branch (origin main in this case). The -u flag sets the upstream branch, allowing you to use git push directly in the future.
+git restore or git restore . (8:06): This command is used to discard changes in your working directory for specified files or all files (.) if they haven't been staged. It reverts the file to its last committed state.
+git restore --staged (9:40): This command unstages a file, moving it from the staging area back to the working directory. This is useful if you accidentally staged a file you didn't intend to commit.
+    </p>
+</body>
+</html>
